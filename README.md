@@ -23,8 +23,8 @@ A lightweight, native macOS screenshot, annotation, OCR, and scrolling-capture m
 ### Long Screenshot
 ![Long Screenshot](docs/screenshots/03-long-screenshot.png)
 
-### Pin Window & Settings
-![Pin Window and Settings](docs/screenshots/04-pin-and-settings.png)
+### Settings
+![SoraShot Settings](docs/screenshots/04-pin-and-settings.png)
 
 ## Default Shortcuts
 
