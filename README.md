@@ -2,8 +2,6 @@
 
 A lightweight, native macOS screenshot, annotation, OCR, and scrolling-capture menu bar app built with Swift 6, AppKit, ScreenCaptureKit, Vision, CoreImage, and Accelerate.
 
-![Capture & Annotations](docs/screenshots/01-capture-annotations.png)
-
 ## Features
 
 - **Area & Window Capture**: Fast capture overlay with pixel dimensions, a live magnifier, and a hex color picker (`C` to copy `#RRGGBB`).
@@ -15,6 +13,9 @@ A lightweight, native macOS screenshot, annotation, OCR, and scrolling-capture m
 - **Customizable Shortcuts & Permissions**: Rebind global hotkeys and check Screen Recording / Accessibility permissions directly in Settings.
 
 ## Screenshots
+
+### Capture & Annotations
+![Capture & Annotations](docs/screenshots/01-capture-annotations.png)
 
 ### OCR Text & Table Detection
 ![OCR Result](docs/screenshots/02-ocr-table.png)
