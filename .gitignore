@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+SoraShot.app/
+SoraShot.zip
+.DS_Store
+*.xcuserstate
