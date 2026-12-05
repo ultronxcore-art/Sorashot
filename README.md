@@ -48,6 +48,18 @@ A lightweight, native macOS screenshot, annotation, OCR, and scrolling-capture m
 
 Download `SoraShot.zip` from the [Latest Release](https://github.com/ultronxcore-art/Sorashot/releases/latest), unzip it, and move `SoraShot.app` to `/Applications`.
 
+### First Launch (Gatekeeper & Permissions)
+
+Because `SoraShot.app` is ad-hoc signed (not notarized with an Apple Developer ID), macOS Gatekeeper will block it the first time you open it:
+
+1. Double-click **SoraShot.app** in `/Applications` and dismiss the Gatekeeper warning (**OK** / **Done**).
+2. Open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to the SoraShot message, then confirm **Open**.
+   - Alternatively, you can remove the quarantine attribute in Terminal:
+     ```zsh
+     xattr -dr com.apple.quarantine /Applications/SoraShot.app
+     ```
+3. On first run, grant **Screen Recording** permission (**System Settings → Privacy & Security → Screen Recording**) so SoraShot can capture screens and run OCR, and optionally **Accessibility** for hands-free Auto Scroll in Long Screenshots. You can also check and open both panes from **SoraShot Settings → macOS Permissions**.
+
 ## Building from Source
 
 Requires Xcode / Swift 6 toolchain on macOS 14+:
